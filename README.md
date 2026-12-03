@@ -2,7 +2,7 @@
 
 **How well does your resume match the job?** Paste your resume and a job description to see a match score, the skills you have, the ones you're missing, and the job description highlighted skill by skill. Everything runs in your browser; nothing is uploaded.
 
-**Live demo:** _add your link here_
+**Live demo:** https://matchmycv-jd.netlify.app
 
 ![MatchMyCV](docs/screenshot.png)
 
